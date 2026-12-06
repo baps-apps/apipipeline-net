@@ -28,7 +28,7 @@
     <!-- xUnit v3 (v2 is in maintenance mode) on Microsoft.Testing.Platform, which global.json makes
          the dotnet test runner. VSTest (Microsoft.NET.Test.Sdk, xunit.runner.visualstudio) is not
          used: MTP v2 refuses VSTest mode on the .NET 10 SDK. -->
-    <PackageVersion Include="xunit.v3" Version="4.0.3" />
+    <PackageVersion Include="xunit.v3" Version="4.0.4" />
     <!-- Coverage (cobertura) and TRX reports, as MTP extensions. TrxReport matches the
          Microsoft.Testing.Platform version xunit.v3 4.0.2 references. -->
     <PackageVersion Include="Microsoft.Testing.Extensions.CodeCoverage" Version="18.12.0" />
